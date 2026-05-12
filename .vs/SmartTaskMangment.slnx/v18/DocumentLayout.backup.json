@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\source\\repos\\SmartTaskMangment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A8D1370A-A450-4892-AEB1-725F857C952C}|SmartTaskMangment\\SmartTaskMangment.csproj|c:\\users\\hp\\source\\repos\\smarttaskmangment\\smarttaskmangment\\home.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8D1370A-A450-4892-AEB1-725F857C952C}|SmartTaskMangment\\SmartTaskMangment.csproj|solutionrelative:smarttaskmangment\\home.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8D1370A-A450-4892-AEB1-725F857C952C}|SmartTaskMangment\\SmartTaskMangment.csproj|C:\\Users\\HP\\source\\repos\\SmartTaskMangment\\smarttaskmangment\\signup.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8D1370A-A450-4892-AEB1-725F857C952C}|SmartTaskMangment\\SmartTaskMangment.csproj|solutionrelative:smarttaskmangment\\signup.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8D1370A-A450-4892-AEB1-725F857C952C}|SmartTaskMangment\\SmartTaskMangment.csproj|C:\\Users\\HP\\source\\repos\\SmartTaskMangment\\smarttaskmangment\\home.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A8D1370A-A450-4892-AEB1-725F857C952C}|SmartTaskMangment\\SmartTaskMangment.csproj|solutionrelative:smarttaskmangment\\home.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8D1370A-A450-4892-AEB1-725F857C952C}|SmartTaskMangment\\SmartTaskMangment.csproj|C:\\Users\\HP\\source\\repos\\SmartTaskMangment\\smarttaskmangment\\signup.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A8D1370A-A450-4892-AEB1-725F857C952C}|SmartTaskMangment\\SmartTaskMangment.csproj|solutionrelative:smarttaskmangment\\signup.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8D1370A-A450-4892-AEB1-725F857C952C}|SmartTaskMangment\\SmartTaskMangment.csproj|C:\\Users\\HP\\source\\repos\\SmartTaskMangment\\smarttaskmangment\\viewtask.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A8D1370A-A450-4892-AEB1-725F857C952C}|SmartTaskMangment\\SmartTaskMangment.csproj|solutionrelative:smarttaskmangment\\viewtask.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8D1370A-A450-4892-AEB1-725F857C952C}|SmartTaskMangment\\SmartTaskMangment.csproj|C:\\Users\\HP\\source\\repos\\SmartTaskMangment\\smarttaskmangment\\viewtask.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8D1370A-A450-4892-AEB1-725F857C952C}|SmartTaskMangment\\SmartTaskMangment.csproj|solutionrelative:smarttaskmangment\\viewtask.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8D1370A-A450-4892-AEB1-725F857C952C}|SmartTaskMangment\\SmartTaskMangment.csproj|C:\\Users\\HP\\source\\repos\\SmartTaskMangment\\smarttaskmangment\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8D1370A-A450-4892-AEB1-725F857C952C}|SmartTaskMangment\\SmartTaskMangment.csproj|solutionrelative:smarttaskmangment\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Home.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SmartTaskMangment\\SmartTaskMangment\\Home.xaml.cs",
+              "RelativeDocumentMoniker": "SmartTaskMangment\\Home.xaml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SmartTaskMangment\\SmartTaskMangment\\Home.xaml.cs",
+              "RelativeToolTip": "SmartTaskMangment\\Home.xaml.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAHEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T09:49:14.629Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SignUp.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SmartTaskMangment\\SmartTaskMangment\\SignUp.xaml.cs",
+              "RelativeDocumentMoniker": "SmartTaskMangment\\SignUp.xaml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SmartTaskMangment\\SmartTaskMangment\\SignUp.xaml.cs",
+              "RelativeToolTip": "SmartTaskMangment\\SignUp.xaml.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAAD0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T08:18:35.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Home.xaml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SmartTaskMangment\\SmartTaskMangment\\Home.xaml",
+              "RelativeDocumentMoniker": "SmartTaskMangment\\Home.xaml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SmartTaskMangment\\SmartTaskMangment\\Home.xaml",
+              "RelativeToolTip": "SmartTaskMangment\\Home.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-07T08:40:00.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SignUp.xaml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SmartTaskMangment\\SmartTaskMangment\\SignUp.xaml",
+              "RelativeDocumentMoniker": "SmartTaskMangment\\SignUp.xaml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SmartTaskMangment\\SmartTaskMangment\\SignUp.xaml",
+              "RelativeToolTip": "SmartTaskMangment\\SignUp.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-06T20:01:33.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ViewTask.xaml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SmartTaskMangment\\SmartTaskMangment\\ViewTask.xaml",
+              "RelativeDocumentMoniker": "SmartTaskMangment\\ViewTask.xaml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SmartTaskMangment\\SmartTaskMangment\\ViewTask.xaml",
+              "RelativeToolTip": "SmartTaskMangment\\ViewTask.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-01T07:41:29.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ViewTask.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SmartTaskMangment\\SmartTaskMangment\\ViewTask.xaml.cs",
+              "RelativeDocumentMoniker": "SmartTaskMangment\\ViewTask.xaml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SmartTaskMangment\\SmartTaskMangment\\ViewTask.xaml.cs",
+              "RelativeToolTip": "SmartTaskMangment\\ViewTask.xaml.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T09:48:42.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SmartTaskMangment\\SmartTaskMangment\\TaskItem.cs",
+              "RelativeDocumentMoniker": "SmartTaskMangment\\TaskItem.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SmartTaskMangment\\SmartTaskMangment\\TaskItem.cs",
+              "RelativeToolTip": "SmartTaskMangment\\TaskItem.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAIwA4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T08:44:27.608Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

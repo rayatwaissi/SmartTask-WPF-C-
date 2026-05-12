@@ -1,0 +1,70 @@
+﻿<Window x:Class="SmartTaskMangment.SignUp"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SmartTaskMangment"
+        mc:Ignorable="d"
+        Title="SignUp" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="2"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- الهيدر -->
+        <StackPanel Orientation="Horizontal">
+            <TextBlock FontSize="40" Width="500" Margin="20,10,30,0" FontWeight="Bold" Foreground="#1a1a2e">Smart Task Management</TextBlock>
+            <Image Source="Logo.png" Height="80" Width="100" Margin="100,5,0,0"/>
+        </StackPanel>
+
+        <!-- الخط الأزرق -->
+        <Rectangle Grid.Row="1" Fill="#4f8ef7"/>
+
+        <!-- المحتوى -->
+        <StackPanel Grid.Row="2" Margin="40,30,40,20">
+
+            <Grid Margin="0,0,0,15">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="20"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <StackPanel Grid.Column="0">
+                    <TextBlock FontSize="16" Margin="0,0,0,5" Foreground="#1a1a2e">Email</TextBlock>
+                    <TextBox x:Name="EmailBox" FontSize="16" Height="36" Padding="8,4"/>
+                </StackPanel>
+
+                <StackPanel Grid.Column="2">
+                    <TextBlock FontSize="16" Margin="0,0,0,5" Foreground="#1a1a2e">Phone</TextBlock>
+                    <TextBox x:Name="Phone" FontSize="16" Height="36" Padding="8,4"/>
+                </StackPanel>
+            </Grid>
+
+            <Grid Margin="0,0,0,20">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="20"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <StackPanel Grid.Column="0">
+                    <TextBlock FontSize="16" Margin="0,0,0,5" Foreground="#1a1a2e">Password</TextBlock>
+                    <PasswordBox x:Name="passwordBox" FontSize="16" Height="36" Padding="8,4"/>
+                </StackPanel>
+
+                <StackPanel Grid.Column="2">
+                    <TextBlock FontSize="16" Margin="0,0,0,5" Foreground="#1a1a2e">Confirm Password</TextBlock>
+                    <PasswordBox x:Name="confirmeBox" FontSize="16" Height="36" Padding="8,4"/>
+                </StackPanel>
+            </Grid>
+
+            <Button Click="signUpButton_Click" HorizontalAlignment="Center" Background="#4f8ef7" Foreground="White"
+                    BorderThickness="0" FontSize="16" Width="140" Content="Sign Up" 
+                    Height="40" FontWeight="Bold"/>
+
+        </StackPanel>
+    </Grid>
+</Window>
